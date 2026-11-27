@@ -47,17 +47,18 @@ Image text: "Tanker fire kills at least 31 in Cairo" / "A fuel tanker
 crashed on the Ring Road and burst into flames, engulfing dozens of
 vehicles; 21 were injured."
 
-- **BBC News**, "Thirty-one killed in massive fire as fuel tanker crashes
-  on Cairo highway", 26 Nov 2026:
-  https://www.facebook.com/bbcnews/posts/pfbid0sW8NQxTiTxpk8Abe9M7zZ6GhPeks4Uot7K36iuQt3yb1TGDrh1e9icv3veCfuL3Kl
-  — "Thirty-one killed in massive fire as fuel tanker crashes on Cairo
-  highway."
-- **Daily Mirror (Sri Lanka)**, "Thirty-one killed in massive fire as
-  fuel tanker crashes on Cairo highway", 26 Nov 2026:
-  https://www.dailymirror.lk/world-news/213/0
-  — "Thirty-one people have been killed and 21 others injured in a large
-  fire on a busy highway in Cairo after a fuel tanker crashed, Egypt's
-  health ministry says."
+- **Al Jazeera**, "Egypt detains driver over Cairo fuel tanker fire that
+  killed 31", 26 Nov 2026:
+  https://www.aljazeera.com/amp/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31
+  — "The tanker burst into flames at about 6:30pm (16:30 GMT) on
+  Wednesday, at the height of the evening rush hour, on an elevated
+  stretch of the ring road in al-Waraq".
+- **CNN**, "At least 31 killed in fuel tanker fire near Cairo, Egyptian
+  authorities say", 25 Nov 2026:
+  https://www.cnn.com/2026/11/25/middleeast/cairo-egypt-tanker-fire-latam-intl
+  — "A tanker truck carrying petroleum products crashed in Egypt's Giza
+  governorate Wednesday, igniting a massive fire that killed at least 31
+  people and injured 21 others, according to Egyptian authorities."
 - Timing note: the crash happened on Wednesday evening, 25 Nov, on
   Cairo's Ring Road in Giza; the death toll of 31 (and 21 injured) was
   confirmed by Egypt's health ministry and reported on Thursday 26 Nov.
@@ -196,10 +197,8 @@ shut for Thanksgiving"
   26 Nov on the mine strikes and refinery attack.
 - **Khaleej Times** (see §1): "Oil prices rise almost 2% after mine
   strikes on ships revive supply concerns", 26 Nov 2026.
-- Brent near $97: **Wall Street Journal** via the 27 Nov OSINT brief
-  (ShepherdSense Watchdog): "Brent settled $96.57 Thursday Nov 26
-  (+$1.96) and traded ~$97.15–$97.40 early Friday" —
-  https://ShepherdSense.github.io/Watchdog/
+- Brent near $97: **Channel News Asia** (see §1): "Brent crude futures
+  settled at $96.57 a barrel, up $1.96".
 - U.S. markets shut: 26 Nov 2026 was Thanksgiving Day (U.S. federal
   holiday; NYSE closed), widely reported in the day's market coverage.
 
